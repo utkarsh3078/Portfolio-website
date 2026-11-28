@@ -10,6 +10,8 @@ export const profile = {
   email: "utkarshyadav3078@gmail.com",
   // The account whose contribution heatmap is shown in the About section
   githubUsername: "utkarsh3078",
+  // Opens in a new tab from the hero and the Contact section
+  resumeUrl: "https://drive.google.com/file/d/1SmZjS38dhuzvpoSAHhf8rfvbukGPhbW-/view?usp=sharing",
   // Shown in the footer. Update it each year.
   copyrightYear: 2026,
 

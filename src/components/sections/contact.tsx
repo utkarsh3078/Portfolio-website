@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail } from "lucide-react";
+import { ArrowUpRight, FileText, Mail } from "lucide-react";
 
 import { CopyEmail } from "@/components/copy-email";
 import { SocialGlyph } from "@/components/icons";
@@ -57,6 +57,18 @@ export function ContactSection() {
                   </a>
                 </li>
               ))}
+              <li>
+                <a
+                  href={profile.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-2 text-muted transition-colors hover:text-fg"
+                >
+                  <FileText className="h-4 w-4" />
+                  Résumé
+                  <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </a>
+              </li>
             </ul>
           </div>
         </div>

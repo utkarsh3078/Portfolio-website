@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, FileText } from "lucide-react";
 import { motion, useMotionValue, useSpring, useTransform } from "motion/react";
 import type { MotionValue } from "motion/react";
 import Image from "next/image";
@@ -187,6 +187,15 @@ export function Hero() {
             >
               Get in touch
               <ArrowUpRight className="h-4 w-4 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
+            <a
+              href={profile.resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex h-12 items-center gap-2 rounded-full border border-line bg-surface/60 pl-5 pr-6 text-[0.95rem] font-medium backdrop-blur transition-colors hover:border-fg/40"
+            >
+              <FileText className="h-4 w-4 text-muted" />
+              Résumé
             </a>
 
             <ul className="ml-1 flex items-center gap-1">
