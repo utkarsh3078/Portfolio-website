@@ -74,7 +74,7 @@ export const profile = {
     {
       year: "2026",
       title: "Typed APIs and AI",
-      text: "Shipped ChaiForms, Market Mayhem and FraudAlert in TypeScript. Now building Anchor and VocalStep.",
+      text: "Shipped Anchor, Market Mayhem and FraudAlert. Now working on ChaiForms and VocalStep.",
     },
   ],
 

@@ -5,6 +5,7 @@ import chaiforms from "@/assets/projects/chaiforms.jpg";
 import fraudalert from "@/assets/projects/fraudalert.jpg";
 import marketmayhem from "@/assets/projects/marketmayhem.jpg";
 import rain2recharge from "@/assets/projects/rain2recharge.jpg";
+import vocalstep from "@/assets/projects/vocalstep.jpg";
 
 export type ProjectStatus = "live" | "wip" | "done";
 
@@ -34,29 +35,30 @@ export const statusLabel: Record<ProjectStatus, string> = {
 /** Projects with commits this month. */
 export const currentProjects: Project[] = [
   {
-    slug: "anchor",
-    title: "Anchor",
-    tagline: "Ask questions about your own documents and get answers that show the page they came from.",
+    slug: "chaiforms",
+    title: "ChaiForms",
+    tagline: "Build a form, publish a link, review the responses.",
     description:
-      "A self-correcting retrieval pipeline. Anchor searches each document two ways (exact words and meaning), merges the results, re-ranks them with a second model, then checks whether the evidence is strong enough. If it is weak, it rewords the question and tries again. If the files don't cover the question, it says so instead of guessing.",
-    now: "Showing the exact source lines behind each answer, and a hand-graded comparison against other systems.",
+      "A form builder with sign-up and login, a dashboard for creating and managing forms, public form pages with expiry dates, and screens for responses and analytics. It is a monorepo with a separate web app and API, typed end to end, with published API docs.",
+    now: "Recent updates let form owners see respondent details and choose how often their responses table refreshes.",
     status: "live",
     period: "2026 · ongoing",
-    context: "Solo · term paper",
-    tags: ["Next.js", "Express", "Gemini API", "Typesense", "Cohere Rerank", "MongoDB"],
+    context: "Solo · hackathon",
+    tags: ["Next.js", "tRPC", "Drizzle", "Zod", "Turborepo", "Tailwind CSS"],
     links: [
-      { label: "Live site", href: "https://anchor-gamma-ten.vercel.app" },
-      { label: "Code", href: "https://github.com/utkarsh3078/anchor" },
+      { label: "Live site", href: "https://chai-forms-web.vercel.app/" },
+      { label: "API docs", href: "https://chai-forms-api.vercel.app/docs" },
+      { label: "Code", href: "https://github.com/utkarsh3078/ChaiForms" },
     ],
-    image: anchor,
+    image: chaiforms,
   },
   {
     slug: "vocalstep",
     title: "VocalStep",
-    tagline: "Daily speaking practice: pick a script, open the teleprompter, read it aloud at your own pace.",
+    tagline: "Practice speaking with a script on a topic you choose.",
     description:
-      "Built for people who want to get comfortable speaking. Sessions run 5, 10 or 15 minutes, in English or Hindi, at three difficulty levels. The sample speeches and the word-timing logic are in place and tested.",
-    now: "Generating a speech on any topic you type in.",
+      "Pick a ready-made speech from the library or generate a five-minute script of your own. The teleprompter highlights each word as you read and lets you adjust the pace.",
+    now: "I’ve expanded the speech library and adjusted the teleprompter layout for phones and larger screens.",
     status: "wip",
     period: "Started Nov 2026",
     context: "Solo",
@@ -65,7 +67,7 @@ export const currentProjects: Project[] = [
       { label: "Live site", href: "https://vocalstep.in" },
       { label: "Code", href: "https://github.com/utkarsh3078/vocalstep" },
     ],
-    visual: "teleprompter",
+    image: vocalstep,
   },
 ];
 
@@ -88,21 +90,20 @@ export const projects: Project[] = [
     image: marketmayhem,
   },
   {
-    slug: "chaiforms",
-    title: "ChaiForms",
-    tagline: "Build a form, publish a link, review the responses.",
+    slug: "anchor",
+    title: "Anchor",
+    tagline: "Ask questions about your own documents and get answers that show the page they came from.",
     description:
-      "A form builder with sign-up and login, a dashboard for creating and managing forms, public form pages with expiry dates, and screens for responses and analytics. It is a monorepo with a separate web app and API, typed end to end, with published API docs.",
-    status: "live",
+      "A self-correcting retrieval pipeline. Anchor searches each document two ways (exact words and meaning), merges the results, re-ranks them with a second model, then checks whether the evidence is strong enough. If it is weak, it rewords the question and tries again. If the files don't cover the question, it says so instead of guessing.",
+    status: "done",
     period: "2026",
-    context: "Solo · hackathon",
-    tags: ["Next.js", "tRPC", "Drizzle", "Zod", "Turborepo", "Tailwind CSS"],
+    context: "Solo · term paper",
+    tags: ["Next.js", "Express", "Gemini API", "Typesense", "Cohere Rerank", "MongoDB"],
     links: [
-      { label: "Live site", href: "https://chai-forms-web.vercel.app/" },
-      { label: "API docs", href: "https://chai-forms-api.vercel.app/docs" },
-      { label: "Code", href: "https://github.com/utkarsh3078/ChaiForms" },
+      { label: "Live site", href: "https://anchor-gamma-ten.vercel.app" },
+      { label: "Code", href: "https://github.com/utkarsh3078/anchor" },
     ],
-    image: chaiforms,
+    image: anchor,
   },
   {
     slug: "fraudalert",
@@ -196,7 +197,7 @@ export const earlierBuilds = [
 
 /** Screenshots that float beside the hero headline. */
 export const heroShots = [
+  { image: chaiforms, alt: "ChaiForms demo form and response table" },
+  { image: vocalstep, alt: "VocalStep homepage with a teleprompter demo" },
   { image: marketmayhem, alt: "Market Mayhem trading dashboard" },
-  { image: anchor, alt: "Anchor landing page" },
-  { image: fraudalert, alt: "FraudAlert detection screen" },
 ];
